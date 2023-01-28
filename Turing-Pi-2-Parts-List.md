@@ -8,6 +8,7 @@ Here are the parts I used to assemble my Turing Pi 2 board.
 * [Adafruit USB-to-TTL Serial Cable](https://www.amazon.com/ADAFRUIT-Industries-954-Serial-Raspberry/dp/B00DJUHGHI)
 * [Raspberry Pi CM4, 8GB, 32GB CM4008032](https://www.pishop.us/product/raspberry-pi-compute-module-4-8gb-32gb-cm4008032-no-wifi/)
 * [NVIDIA Jetson Xavier NX 16GB Module](https://www.arrow.com/en/products/900-83668-0030-000/nvidia)
+* [Kingston Renegade NVMe SSD 1TB](https://www.kingston.com/en/ssd/gaming/kingston-fury-renegade-nvme-m2-ssd)
 
 A few notes - 
 
