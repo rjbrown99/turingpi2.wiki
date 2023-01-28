@@ -1,3 +1,6 @@
 Here are the parts I used to assemble my Turing Pi 2 board.
 
+* [Turing Pi 2 Motherboard](https://turingpi.com/product/turing-pi-2/)
 * [Fractal Design Node 202 Chassis](https://www.newegg.com/black-fractal-design-node-202-mini-itx/p/N82E16811352058?Item=N82E16811352058)
+* [Corsair SF600 Platinum](https://www.amazon.com/dp/B07F84FJ1G?psc=1&ref=ppx_yo2ov_dt_b_product_details)
+* [Adafruit USB-to-TTL Serial Cable](https://www.amazon.com/ADAFRUIT-Industries-954-Serial-Raspberry/dp/B00DJUHGHI)
