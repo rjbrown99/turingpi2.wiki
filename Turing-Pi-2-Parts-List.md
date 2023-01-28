@@ -7,5 +7,6 @@ Here are the parts I used to assemble my Turing Pi 2 board.
 
 * [Raspberry Pi CM4, 8GB, 32GB CM4008032](https://www.pishop.us/product/raspberry-pi-compute-module-4-8gb-32gb-cm4008032-no-wifi/)
 
+A few notes - 
 
-- [Turing Pi 2 Documentation](https://help.turingpi.com/hc/en-us/articles/8685707578013-Welcome)
+* [Turing Pi 2 Documentation](https://help.turingpi.com/hc/en-us/articles/8685707578013-Welcome)
