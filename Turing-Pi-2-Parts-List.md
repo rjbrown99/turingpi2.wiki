@@ -12,3 +12,4 @@ Here are the parts I used to assemble my Turing Pi 2 board.
 A few notes - 
 
 * [Turing Pi 2 Documentation](https://help.turingpi.com/hc/en-us/articles/8685707578013-Welcome)
+* The docs suggest not installing a battery on the motherboard right now, there may be a bug they are working through.
