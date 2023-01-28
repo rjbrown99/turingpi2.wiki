@@ -6,3 +6,6 @@ Here are the parts I used to assemble my Turing Pi 2 board.
 * [Adafruit USB-to-TTL Serial Cable](https://www.amazon.com/ADAFRUIT-Industries-954-Serial-Raspberry/dp/B00DJUHGHI)
 
 * [Raspberry Pi CM4, 8GB, 32GB CM4008032](https://www.pishop.us/product/raspberry-pi-compute-module-4-8gb-32gb-cm4008032-no-wifi/)
+
+
+- [Turing Pi 2 Documentation](https://help.turingpi.com/hc/en-us/articles/8685707578013-Welcome)
