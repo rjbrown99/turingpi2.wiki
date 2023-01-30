@@ -10,8 +10,10 @@ Here are the parts I used to assemble my Turing Pi 2 board.
 * [NVIDIA Jetson Xavier NX 16GB Module](https://www.arrow.com/en/products/900-83668-0030-000/nvidia)
 * [Seeed Studio Aluminum Heatsink for Xavier NX](https://www.amazon.com/dp/B099KCW9J9)
 * [Kingston Renegade NVMe SSD 1TB](https://www.kingston.com/en/ssd/gaming/kingston-fury-renegade-nvme-m2-ssd)
+* [M.2 Screw Kit](https://www.amazon.com/gp/product/B07Q3DLCJ4/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)
 
 A few notes - 
 
 * [Turing Pi 2 Documentation](https://help.turingpi.com/hc/en-us/articles/8685707578013-Welcome)
 * The docs suggest not installing a battery on the motherboard right now, there may be a bug they are working through.
+* The board does not come with M.2 screws, and it takes M3 size. Link to a kit is above.
