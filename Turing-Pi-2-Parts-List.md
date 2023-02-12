@@ -1,5 +1,7 @@
 Here are the parts I used to assemble my Turing Pi 2 board.
 
+This is a work in progress, I'm not yet done with a 100% working setup. Will remove this notice when I hit the finish line.
+
 * [Turing Pi 2 Motherboard](https://turingpi.com/product/turing-pi-2/)
 * [Turing Pi 2 Raspberry Pi Compute Module 4 Adapter](https://turingpi.com/product/cm4-adapter), one for each CM4 you will be using
 * [Turing Pi 2 IO Shield](https://turingpi.com/product/io-shield/)
