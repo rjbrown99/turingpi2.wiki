@@ -22,4 +22,4 @@ A few notes -
 * The docs suggest not installing a battery on the motherboard right now, there may be a bug they are working through.
 * The board does not come with screws for the NVMe slots and it takes M3 size. Link to a kit is above.
 * There have been reports that imaging a Raspberry Pi CM4 module on node 1 may result in a failed write. Advice is to connect your CM4 to any node other than node 1 for the initial imaging process.
- * After installing the Raspbian image, I had to edit config.txt and uncomment hdmi_safe=1 for it to work with my monitor. You may or may not have to do that.
+ * After installing the Raspbian image, I had to edit config.txt on the boot volume and uncomment hdmi_safe=1 for it to work with my monitor. You may or may not have to do that.
