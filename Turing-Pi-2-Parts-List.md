@@ -18,5 +18,5 @@ A few notes -
 
 * [Turing Pi 2 Documentation](https://help.turingpi.com/hc/en-us/articles/8685707578013-Welcome)
 * The docs suggest not installing a battery on the motherboard right now, there may be a bug they are working through.
-* The board does not come with M.2 screws, and it takes M3 size. Link to a kit is above.
+* The board does not come with screws for the NVMe slots and it takes M3 size. Link to a kit is above.
 * There have been reports that imaging a Raspberry Pi CM4 module on node 1 may result in a failed write. Advice is to connect your CM4 to any node other than node 1 for the initial imaging process.
