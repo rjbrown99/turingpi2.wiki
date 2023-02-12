@@ -6,7 +6,7 @@ Here are the parts I used to assemble my Turing Pi 2 board.
 * [Fractal Design Node 202 Chassis](https://www.newegg.com/black-fractal-design-node-202-mini-itx/p/N82E16811352058?Item=N82E16811352058)
 * [Corsair SF600 Platinum](https://www.amazon.com/dp/B07F84FJ1G?psc=1&ref=ppx_yo2ov_dt_b_product_details)
 * [Raspberry Pi CM4, 8GB, 32GB CM4008032](https://www.pishop.us/product/raspberry-pi-compute-module-4-8gb-32gb-cm4008032-no-wifi/)
-* [Waveshare Heatsink for Raspberry Pi](https://www.amazon.com/dp/B09NVP9C9B)
+  * [Waveshare Heatsink for Raspberry Pi](https://www.amazon.com/dp/B09NVP9C9B)
 * [NVIDIA Jetson Xavier NX 16GB Module](https://www.arrow.com/en/products/900-83668-0030-000/nvidia)
   * [Kingston Renegade NVMe SSD 1TB](https://www.kingston.com/en/ssd/gaming/kingston-fury-renegade-nvme-m2-ssd)
   * [Seeed Studio Aluminum Heatsink for Xavier NX](https://www.amazon.com/dp/B099KCW9J9)
