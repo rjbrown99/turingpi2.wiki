@@ -12,6 +12,7 @@ Here are the parts I used to assemble my Turing Pi 2 board.
 * [Kingston Renegade NVMe SSD 1TB](https://www.kingston.com/en/ssd/gaming/kingston-fury-renegade-nvme-m2-ssd)
 * [M.2 Screw Kit](https://www.amazon.com/gp/product/B07Q3DLCJ4/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)
 * [USB to TTL adapter for access to the BMC](https://www.amazon.com/dp/B07WX2DSVB)
+* [USB A to USB A cable to flash the Raspberry Pi](https://www.amazon.com/Monoprice-Male-24AWG-Cable-Plated/dp/B002KKZRYM/)
 
 A few notes - 
 
