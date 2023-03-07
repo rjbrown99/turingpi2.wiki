@@ -23,3 +23,5 @@ A few notes -
 * The board does not come with screws for the NVMe slots and it takes M3 size. Link to a kit is above.
 * There have been reports that imaging a Raspberry Pi CM4 module on node 1 may result in a failed write. Advice is to connect your CM4 to any node other than node 1 for the initial imaging process.
  * After installing the Raspbian image, I had to edit config.txt on the boot volume and uncomment hdmi_safe=1 for it to work with my monitor. You may or may not have to do that.
+
+At this point my board is showing a series of ECC memory errors for the BMC and it kernel panics upon poweron. I'm awaiting a reply from the Turing Pi folks on a potential replacement. No updates to this page until I have new hardware.
